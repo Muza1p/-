@@ -1,0 +1,6 @@
+{
+  "name": "ملاحظاتي",
+  "description": "تطبيق ملاحظات بسيط وسريع بدون إنترنت",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
